@@ -16,7 +16,7 @@ states from the player do not flash between songs.
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/ssupt/omarchy-media-controls.git --enable
+omarchy plugin add https://github.com/luoshuu/omarchy-media-controls.git --enable
 ```
 
 The plugin ID is `ssupt.media-controls`. Enabling it replaces `omarchy.media`;
@@ -244,4 +244,4 @@ validator in Arch Linux against the Omarchy revision pinned in
 Plugin code uses the [MIT license](LICENSE). Bundled DINish and Hakkou Mincho
 fonts use the [SIL Open Font License 1.1](assets/fonts/OFL.txt).
 
-More plugins: [omarchy-plugins](https://github.com/ssupt/omarchy-plugins).
+More plugins: [omarchy-plugins](https://github.com/luoshuu/omarchy-plugins).
